@@ -1,0 +1,8 @@
+Options -Indexes
+
+RewriteEngine On
+RewriteRule ^(?:\.git(?:/|$)|$) - [F,L]
+
+<Files ".DS_Store">
+    Require all denied
+</Files>
