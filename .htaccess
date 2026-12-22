@@ -6,3 +6,7 @@ RewriteRule ^(?:\.git(?:/|$)|$) - [F,L]
 <Files ".DS_Store">
     Require all denied
 </Files>
+
+<FilesMatch "^(?:trevia(?:\.pub)?|README\.md)$">
+    Require all denied
+</FilesMatch>
